@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/01BasicKnowledge/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01BasicKnowledge/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/05class-object/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/05class-object/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/06String/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/06String/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/07ArrayList/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/07ArrayList/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/08OOP-plus/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/08OOP-plus/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/09PuzzleGame/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/09PuzzleGame/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/10UsefulAPI/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/10UsefulAPI/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/11CommonAlgorithms/src/main/java" charset="UTF-8" />
@@ -22,8 +34,6 @@
     <file url="file://$PROJECT_DIR$/18MultiThread/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/19Web/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/19Web/src/main/resources" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/1BasicKnowledge/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/1BasicKnowledge/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/20Reflect/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/20Reflect/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/21DynamicProxy/src/main/java" charset="UTF-8" />
@@ -44,16 +54,6 @@
     <file url="file://$PROJECT_DIR$/3array/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/4method/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/4method/src/main/resources" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/5class-object/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/5class-object/src/main/resources" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/6String/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/6String/src/main/resources" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/7ArrayList/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/7ArrayList/src/main/resources" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/8OOP-plus/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/8OOP-plus/src/main/resources" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/9PuzzleGame/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/9PuzzleGame/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
   </component>

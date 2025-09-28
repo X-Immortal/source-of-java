@@ -9,12 +9,12 @@
     <version>1.0-SNAPSHOT</version>
     <packaging>pom</packaging>
     <modules>
-        <module>1BasicKnowledge</module>
-        <module>5class-object</module>
-        <module>6String</module>
-        <module>7ArrayList</module>
-        <module>8OOP-plus</module>
-        <module>9PuzzleGame</module>
+        <module>01BasicKnowledge</module>
+        <module>05class-object</module>
+        <module>06String</module>
+        <module>07ArrayList</module>
+        <module>08OOP-plus</module>
+        <module>09PuzzleGame</module>
         <module>10UsefulAPI</module>
         <module>11CommonAlgorithms</module>
         <module>12Sets</module>
