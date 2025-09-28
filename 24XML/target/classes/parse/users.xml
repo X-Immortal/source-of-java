@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<users>
+
+    <user id="1">
+        <username>zhangsan</username>
+        <password>1234</password>
+        <personID>110101202010101234</personID>
+        <phoneID>13112345678</phoneID>
+        <admin>true</admin>
+    </user>
+
+    <user id="2">
+        <username>lisi</username>
+        <password>123</password>
+        <personID>110101202010101235</personID>
+        <phoneID>13112345679</phoneID>
+        <admin>false</admin>
+    </user>
+
+</users>

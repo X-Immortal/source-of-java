@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="9PuzzleGame" />
+        <module name="19Web" />
+        <module name="20Reflect" />
+        <module name="26Annotation" />
+        <module name="1BasicKnowledge" />
+        <module name="7ArrayList" />
+        <module name="23ClassLoader" />
+        <module name="5class-object" />
+        <module name="13RollCaller" />
+        <module name="21DynamicProxy" />
+        <module name="24XML" />
+        <module name="6String" />
+        <module name="16IOStream" />
+        <module name="25Test" />
+        <module name="10UsefulAPI" />
+        <module name="11CommonAlgorithms" />
+        <module name="14DouDiZhu" />
+        <module name="12Sets" />
+        <module name="15Exception" />
+        <module name="18MultiThread" />
+        <module name="8OOP-plus" />
+        <module name="17Crawler" />
+        <module name="22Log" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="2guessing_game" target="21" />
+      <module name="3array" target="21" />
+      <module name="4method" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

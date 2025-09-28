@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--根标签必须有，且只能有一个-->
+<students>
+<!--    下面表示第一个学生的信息-->
+    <student id="1">
+        <!--
+            &lt; 表示 <
+            &gt; 表示 >
+            &amp; 表示 &
+            &apos; 表示 '
+            &quot; 表示 "
+        -->
+        <name>1&lt;2</name>
+    </student>
+
+    <student>
+        <!--CDATA区域中的内容会被解析为普通文本-->
+        <name> <![CDATA[ <<<<<>>>>> ]]> </name>
+    </student>
+
+
+</students>
