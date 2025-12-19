@@ -10,7 +10,7 @@ public class UsersData {
     private static User currentUser;
     private static HashSet<User> users;
     private static HashSet<String> usernames;
-    private static final String USERS_PATH = "9PuzzleGame\\data\\users";
+    private static final String USERS_PATH = "09PuzzleGame\\data\\users";
 
     static {
         File usersFile = new File(USERS_PATH);

@@ -8,7 +8,7 @@ import java.util.HashMap;
 public class GameData {
     private GameData() {}
 
-    private static final String GAME_DATA_PATH = "9PuzzleGame\\data\\gameData";
+    private static final String GAME_DATA_PATH = "09PuzzleGame\\data\\gameData";
     private static HashMap<User, Game> gameData;
 
     static {

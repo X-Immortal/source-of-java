@@ -18,7 +18,7 @@ public class GameJFrame extends JFrame {
     private static final GameJFrame instance = new GameJFrame();
 
     // 相对路径: 以当前项目为起点
-    private static final String IMAGE_DIR_PATH = "9PuzzleGame/image/";
+    private static final String IMAGE_DIR_PATH = "09PuzzleGame/image/";
     private static final int ARR_LEN = 4;
 
     private final Game game = new Game();

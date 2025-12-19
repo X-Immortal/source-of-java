@@ -13,8 +13,8 @@ public class LoginJFrame extends JFrame {
     static final LoginJFrame instance = new LoginJFrame();
 
     // 相对路径: 以当前项目为起点
-    private static final String IMAGE_DIR_PATH = "9PuzzleGame/image/login/";
-    private static final String ICON_PATH = "9PuzzleGame/image/damie.jpg";
+    private static final String IMAGE_DIR_PATH = "09PuzzleGame/image/login/";
+    private static final String ICON_PATH = "09PuzzleGame/image/damie.jpg";
 
     private final Container contentPane = this.getContentPane();
     private final JTextField usernameText = new JTextField();

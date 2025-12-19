@@ -12,8 +12,8 @@ public class RegisterJFrame extends JFrame {
     private static final RegisterJFrame instance = new RegisterJFrame();
 
     // 相对路径: 以当前项目为起点
-    private static final String IMAGE_DIR_PATH = "9PuzzleGame/image/register/";
-    private static final String ICON_PATH = "9PuzzleGame/image/damie.jpg";
+    private static final String IMAGE_DIR_PATH = "09PuzzleGame/image/register/";
+    private static final String ICON_PATH = "09PuzzleGame/image/damie.jpg";
 
     private final Container contentPane = this.getContentPane();
     private final JTextField usernameText = new JTextField();
